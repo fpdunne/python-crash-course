@@ -17,7 +17,7 @@ print()
 # 2-6
 famous_person = 'Finley Peter Dunne'
 famous_quote = 'To comfort the afflicted and afflict the comfortable.'
-message = author + ' once said, ' + '"' + quote + '"'
+message = famous_person + ' once said, ' + '"' + famous_quote + '"'
 print(message)
 
 print()
